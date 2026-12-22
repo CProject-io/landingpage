@@ -38,19 +38,20 @@
 
                 <div class="grid-item" style="text-align: left; margin-bottom: 30px;">
                     <h3>Tech Stack: Polkadot / Substrate</h3>
-                    <p>We plan to build the blockchain with <strong>Substrate</strong>, the development framework from Polkadot, because of its modularity and customization capabilities. It would allow us to "unplug" standard consensus mechanisms and "plug in" our own Proof-of-Generation without having to reinvent the entire blockchain technology stack.</p>
+                    <p>We plan to build the blockchain with <strong>Substrate</strong>, the development framework from Polkadot, because of its modularity and customization capabilities. It would allow us to add our own modules without having to reinvent the entire blockchain technology stack.</p>
                 </div>
 
                 <div class="grid-item" style="text-align: left; margin-bottom: 30px;">
-                    <h3>Consensus: Proof-of-Generation (PoG)</h3>
-                    <p>PoG is our central proposal. Instead of PoW or PoS, block validation and network security would depend on proof of renewable energy generation. How to verify that energy reliably is still an open research problem. For more details, see our PoG documentation.</p>
+                    <h3>Consensus: To Be Selected</h3>
+                    <p>Network security will rely on an established consensus mechanism, which we have not selected yet. We first proposed Proof of Generation (PoG) for this role, but our simulations and cost estimates showed that generation reports can be faked cheaply. PoG is now our proposal to recognize nodes that run on their own renewable energy. It gives no votes.</p>
                 </div>
                 
                 <div class="grid-item" style="text-align: left; margin-bottom: 30px;">
                     <h3>Modular Logic: Pallets</h3>
                     <p>With Substrate, C-Project's logic would be organized into modules called <strong>pallets</strong>. The planned pallets are: </p>
                     <ul>
-                        <li><strong>PoG:</strong> Manages energy reporting and validation.</li>
+                        <li><strong>Services:</strong> Records the services each node provides and their proofs.</li>
+                        <li><strong>Energy records (PoG):</strong> Stores energy reports and how plausible they are.</li>
                         <li><strong>Tokenomics:</strong> Controls the issuance and distribution of rewards.</li>
                         <li><strong>Governance:</strong> Allows the community to make decisions about the project's future.</li>
                         <li><strong>Use Cases:</strong> Specific pallets for services like messaging or payments.</li>
@@ -59,7 +60,7 @@
 
                  <div class="grid-item" style="text-align: left;">
                     <h3>Tokenomics: Under Design</h3>
-                    <p>We are studying a token model linked to the cost of producing renewable energy and to the use of the network's services. No token has been issued, and none is for sale.</p>
+                    <p>We are studying a token model based mainly on the use of services the network can verify, such as storage, computation and guaranteed bandwidth. No token has been issued, and none is for sale.</p>
                 </div>
             </div>
         </section>
