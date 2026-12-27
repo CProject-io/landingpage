@@ -34,7 +34,7 @@
         <section class="hero" id="home">
             <div class="hero-content">
                 <h1>The Infrastructure for a Decentralized World.</h1>
-                <p>C-Project is an open-source initiative to create a decentralized network of physical nodes, powered by their own renewable energy and sustained by their own internal economy.</p>
+                <p>C-Project is an open-source initiative to build a network where every member is a node, powered by its own renewable energy and harder to censor or shut down.</p>
                 <div class="cta-buttons">
                     <a href="project.html" class="btn btn-primary">Learn About the Project</a>
                     <a href="https://github.com/orgs/CProject-io/discussions" target="_blank" class="btn btn-secondary">Join the Community</a>
@@ -46,9 +46,9 @@
             <div class="container">
                 <h2>Our Vision</h2>
                 <p style="text-align: center; max-width: 800px; margin: 0 auto; color: var(--color-text-muted);">
-                    We want to create a network of open-source physical nodes, each powered by its own solar or wind energy system. Every node will run a dedicated operating system that makes it part of the network and a node of C-Project's own blockchain. That blockchain is what creates the project's internal economy, supported by the physical infrastructure.<br><br>
-                    The ultimate goal is not to replace internet providers, but to build a free and universal access infrastructure layer (Layer 0). This network aims to ensure that anyone, anywhere, can access basic and essential services, such as making a DeFi transaction or sending a P2P message, in a resilient and censorship-resistant manner.<br><br>
-                    The goal is a self-sustaining network that supports a defined set of protocols, mainly economic and communication ones.
+                    We want to create a network of open-source physical nodes that connect directly to each other, in an ad hoc style. Every member is a node, and each node is designed to run on its own solar or wind energy, so that the network does not depend on an internet provider or on the power grid.<br><br>
+                    The ultimate goal is not to replace internet providers, but to build a free and universal access infrastructure layer (Layer 0). The aim is that people can communicate and exchange value even when other networks fail or are blocked.<br><br>
+                    A blockchain is intended to operate over this network and support the protocols for communication and for exchanging value.
                 </p>
             </div>
         </section>
@@ -57,19 +57,18 @@
             <div class="container">
                 <h2>Current Status</h2>
                 <p style="text-align: center; max-width: 800px; margin: 0 auto 40px auto; color: var(--color-text-muted);">
-                    C-Project is in the design and research stage. Nothing has been built yet: there are no nodes, node software, blockchain or token. We are not accepting donations or investment.
+                    C-Project is in the design and research stage. Nothing has been built yet: there are no nodes, node software, blockchain or token. We have simulations and a network test with four virtual nodes on one computer. We are not accepting donations or investment.
                 </p>
                 <div class="status-wrap">
                     <table class="status-table">
                         <thead><tr><th scope="col">Component</th><th scope="col">Status</th></tr></thead>
                         <tbody>
-                            <tr><td>Network architecture</td><td>Design and research</td></tr>
+                            <tr><td>Network</td><td>Tested with virtual nodes; no radios yet</td></tr>
                             <tr><td>Blockchain and consensus</td><td>Design; consensus not selected</td></tr>
-                            <tr><td>Paid services and their proofs</td><td>Not designed yet</td></tr>
                             <tr><td>Node hardware</td><td>Guidelines only; nothing built</td></tr>
                             <tr><td>Node operating system</td><td>Concept; no code</td></tr>
                             <tr><td>Generation validators (PoG)</td><td>Simulated only; no hardware built</td></tr>
-                            <tr><td>Token and governance</td><td>Proposal</td></tr>
+                            <tr><td>Internal economy, token and governance</td><td>Open question</td></tr>
                             <tr><td>Integration of components</td><td>Not started</td></tr>
                         </tbody>
                     </table>
@@ -79,8 +78,8 @@
 
         <section id="pog">
             <div class="container">
-                <h2>Core Proposal: Nodes Paid for Real Services</h2>
-                <p style="text-align: center; max-width: 700px; margin: 0 auto 40px auto; color: var(--color-text-muted);">Nodes would earn mainly by providing services the network can verify, such as storage, computation and guaranteed bandwidth. Proof of Generation (PoG) is our research into recognizing nodes that run on their own renewable energy. It gives no votes, because our simulations show that energy reports can be faked.</p>
+                <h2>Core Proposal: Self-Sustaining Nodes</h2>
+                <p style="text-align: center; max-width: 700px; margin: 0 auto 40px auto; color: var(--color-text-muted);">A node with its own energy can keep working when the power grid fails, which makes the network harder to shut down. Proof of Generation (PoG) is our research into checking that nodes run on their own renewable energy. It is not solved: our simulations show that energy reports can be faked, so they give no votes.</p>
                 <div class="cta-buttons">
                      <a href="https://github.com/CProject-io/LandingDocs/blob/main/%F0%9F%93%81%20docs/PoG.md" target="_blank" class="btn btn-primary">Read the PoG Proposal</a>
                      <a href="https://github.com/CProject-io/nodo/blob/main/experiments/README.md" target="_blank" class="btn btn-secondary">See the Experiments</a>
@@ -95,15 +94,15 @@
                 <div class="grid">
                     <div class="grid-item">
                         <h3>Resilient Payments</h3>
-                        <p>Execute transactions with C-Project's native token or other cryptocurrencies on an infrastructure that cannot be easily shut down.</p>
+                        <p>Exchange value over an infrastructure designed to be harder to shut down.</p>
                     </div>
                     <div class="grid-item">
                         <h3>Secure P2P Messaging</h3>
-                        <p>Communicate privately and without censorship, knowing your messages travel through a network of peers, not central servers.</p>
+                        <p>Send encrypted messages that travel through a network of peers instead of central servers.</p>
                     </div>
                     <div class="grid-item">
-                        <h3>True Interoperability</h3>
-                        <p>Offer a physical network layer for other blockchains to run on, increasing their own decentralization and resilience.</p>
+                        <h3>A Layer for Other Blockchains</h3>
+                        <p>Offer a physical network layer that other blockchains could also run on.</p>
                     </div>
                 </div>
             </div>
@@ -125,8 +124,8 @@
                         <p>Each node is designed to be <strong>energetically self-sufficient</strong>, so the network can keep running during power outages.</p>
                     </div>
                     <div class="grid-item">
-                        <h3>Circular Economy ♻️</h3>
-                        <p>The proposed model links tokens to the services nodes provide, with a burn mechanism intended to <strong>discourage speculative accumulation</strong>.</p>
+                        <h3>Censorship Resistance 📡</h3>
+                        <p>Direct links between members aim to keep communication working <strong>without a central provider that can cut it off</strong>. This still has to be tested.</p>
                     </div>
                     <div class="grid-item">
                         <h3>Smart Cities 🏘️</h3>
@@ -144,7 +143,7 @@
             <div class="container">
                 <h2>Possible Applications</h2>
                  <p style="text-align: center; max-width: 800px; margin: 0 auto 40px auto; color: var(--color-text-muted);">
-                    Directions the project could take once the core technology is validated. None of these services is available today.
+                    Secondary directions the project could take once the network works. They are not its purpose, and none is available today.
                 </p>
                 <div class="grid">
                     <div class="grid-item">
@@ -153,7 +152,7 @@
                     </div>
                     <div class="grid-item">
                         <h3>Decentralized Services</h3>
-                        <p><strong>Distributed storage, P2P connectivity, and cloud services</strong> with fees linked to real capacity.</p>
+                        <p><strong>Distributed storage, P2P connectivity, and cloud services</strong> offered between members.</p>
                     </div>
                     <div class="grid-item">
                         <h3>Local Governments / Smart Cities</h3>

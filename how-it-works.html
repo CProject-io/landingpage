@@ -103,7 +103,7 @@
                     <p class="section-note">One solar panel, one Raspberry Pi, but three services running inside a single Linux image. Select "PoG checks" below to see how the network would judge whether reported energy is plausible.</p>
                     <div class="diagram-frame">
                         <figure>
-                            <svg viewBox="0 0 640 560" role="img" aria-label="Diagram: the renewable generator powers the sensor, which signs the measurement and passes it to the node OS; inside the OS, the energy auditor feeds the chain client while the mesh networking daemon runs in parallel; the output splits into mesh network access on one side and PoG checks on the other, which end in a generation record with a small capped extra and no votes.">
+                            <svg viewBox="0 0 640 560" role="img" aria-label="Diagram: the renewable generator powers the sensor, which signs the measurement and passes it to the node OS; inside the OS, the energy auditor feeds the chain client while the mesh networking daemon runs in parallel; the output splits into mesh network access on one side and PoG checks on the other, which end in a generation record with no reward for now and no votes.">
                                 <defs>
                                     <marker id="arrow-a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
                                         <path d="M0,0 L10,5 L0,10 z" fill="currentColor"/>
@@ -165,9 +165,9 @@
 
                                 <rect class="box box-accent" x="379" y="484" width="220" height="56" rx="6"/>
                                 <text class="lbl" x="489" y="509" text-anchor="middle">Generation record</text>
-                                <text class="lbl-sm mono" x="489" y="527" text-anchor="middle">capped extra, no votes</text>
+                                <text class="lbl-sm mono" x="489" y="527" text-anchor="middle">no votes, no reward</text>
                             </svg>
-                            <figcaption>The same Linux image hosts all three node services; PoG checks only record whether reported energy is plausible. Nodes would be paid mainly for services the network can verify.</figcaption>
+                            <figcaption>The same Linux image hosts all three node services; PoG checks only record whether reported energy is plausible. The node is designed to keep relaying messages on its own energy, and the blockchain operates over the mesh.</figcaption>
                         </figure>
 
                         <div class="pog-detail" id="pog-detail" hidden>
@@ -284,7 +284,7 @@
                 </div>
 
                 <div class="section-block" style="margin-bottom:40px;">
-                    <h3>3. What Is Free and What Costs Tokens</h3>
+                    <h3>3. What Is Free and What Could Be Paid</h3>
                     <p class="section-note">The network doesn't charge for existing; it charges for consuming another node's finite resources.</p>
                     <div class="grid">
                         <div class="grid-item">
@@ -296,7 +296,7 @@
                             </ul>
                         </div>
                         <div class="grid-item">
-                            <h3>Paid in Tokens</h3>
+                            <h3>Could Be Paid</h3>
                             <ul>
                                 <li>Dedicated storage for a third party's data</li>
                                 <li>Sustained compute on a specific node</li>
