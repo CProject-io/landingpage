@@ -34,33 +34,32 @@
         <section>
             <div class="container">
                 <h2 style="margin-bottom: 20px;">The C-Project Blockchain</h2>
-                <p style="text-align: center; max-width: 800px; margin: 0 auto 40px auto; color: var(--color-text-muted);">The proposed coordination layer of C-Project. It is in the design stage: no blockchain or token exists yet.</p>
+                <p style="text-align: center; max-width: 800px; margin: 0 auto 40px auto; color: var(--color-text-muted);">Intended to operate over the C-Project network and support communication and the exchange of value. It is in the design stage: no blockchain or token exists yet.</p>
 
                 <div class="grid-item" style="text-align: left; margin-bottom: 30px;">
                     <h3>Tech Stack: Polkadot / Substrate</h3>
-                    <p>We plan to build the blockchain with <strong>Substrate</strong>, the development framework from Polkadot, because of its modularity and customization capabilities. It would allow us to add our own modules without having to reinvent the entire blockchain technology stack.</p>
+                    <p>We plan to build the blockchain with <strong>Substrate</strong>, the development framework from Polkadot, because of its modularity and customization capabilities. It would allow us to add our own modules without having to reinvent the entire blockchain technology stack. How a blockchain behaves over slow links and isolated nodes is an open question.</p>
                 </div>
 
                 <div class="grid-item" style="text-align: left; margin-bottom: 30px;">
                     <h3>Consensus: To Be Selected</h3>
-                    <p>Network security will rely on an established consensus mechanism, which we have not selected yet. We first proposed Proof of Generation (PoG) for this role, but our simulations and cost estimates showed that generation reports can be faked cheaply. PoG is now our proposal to recognize nodes that run on their own renewable energy. It gives no votes.</p>
+                    <p>Network security will rely on an established consensus mechanism, which we have not selected yet. We first proposed Proof of Generation (PoG) for this role, but our simulations and cost estimates showed that generation reports can be faked cheaply. PoG is now our research into checking that nodes run on their own renewable energy. It gives no votes.</p>
                 </div>
                 
                 <div class="grid-item" style="text-align: left; margin-bottom: 30px;">
                     <h3>Modular Logic: Pallets</h3>
                     <p>With Substrate, C-Project's logic would be organized into modules called <strong>pallets</strong>. The planned pallets are: </p>
                     <ul>
-                        <li><strong>Services:</strong> Records the services each node provides and their proofs.</li>
                         <li><strong>Energy records (PoG):</strong> Stores energy reports and how plausible they are.</li>
-                        <li><strong>Tokenomics:</strong> Controls the issuance and distribution of rewards.</li>
+                        <li><strong>Tokenomics:</strong> Would support the exchange of value. Its rules are not defined.</li>
                         <li><strong>Governance:</strong> Allows the community to make decisions about the project's future.</li>
                         <li><strong>Use Cases:</strong> Specific pallets for services like messaging or payments.</li>
                     </ul>
                 </div>
 
                  <div class="grid-item" style="text-align: left;">
-                    <h3>Tokenomics: Under Design</h3>
-                    <p>We are studying a token model based mainly on the use of services the network can verify, such as storage, computation and guaranteed bandwidth. No token has been issued, and none is for sale.</p>
+                    <h3>Internal Economy: Open Question</h3>
+                    <p>We have not decided how the network would cover its costs, or whether it needs a token. Paid services, such as storage, are one possibility. No token has been issued, and none is for sale.</p>
                 </div>
             </div>
         </section>
